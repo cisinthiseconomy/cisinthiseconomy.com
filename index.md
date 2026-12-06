@@ -1,3 +1,5 @@
+### Welcome to nago's corner of the internet
+
 heya its ur good pal Nago, dj/turntablist, melee TO, transgender homosexual and some other shit idk
 
 Three time DMC World finalist, IDA 2023 World 3rd place, 160BPM fiend.
