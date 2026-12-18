@@ -2,9 +2,9 @@
 
 heya its ur good pal Nago, dj/turntablist, melee TO, transgender homosexual and some other shit idk
 
-Three time DMC World finalist, IDA 2023 World 3rd place, 160BPM fiend.
+Three time DMC World finalist, IDA 2023 World 3rd place, high-energy club music fiend.
 
-if you need to get a hold of me for anything, e-mail me at cisinthiseconomy@protonmail.com or send me a DM on instagram if you're allergic to e-mail.
+if you need to get a hold of me for anything, e-mail me at cisinthiseconomy@protonmail.com or send me a DM on [instagram](http://instagram.com/cisinthiseconomy) if you're allergic to e-mail.
 
 
 
