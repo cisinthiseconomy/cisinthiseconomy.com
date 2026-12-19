@@ -20,7 +20,11 @@ if you need to get a hold of me for anything, e-mail me at cisinthiseconomy@prot
 - [Community Skratch Games 2026](https://www.youtube.com/watch?v=SK8iVyJ-I5U) Galway, Ireland
 - [DMC 2026 World Finals](https://www.youtube.com/watch?v=echDAGabUQc) London, England
 
-### List of Melee articles
+### Curated list of my favourite pieces of writing
+- [Please stop trying to make Melee an “e-sport” (May 11th, 2021)](/ComparativeMeleeEssay)
+- [DMC 2026 Retrospective (Dec 19th, 2026)](/DMC2026Retrospective)
+
+### Masterlist of articles written by me, hosted on this website
 - [Please stop trying to make Melee an “e-sport” (May 11th, 2021)](/ComparativeMeleeEssay)
 - [DSEA Winter 2023 preview (Jan 2nd, 2023)](/DSEAWinter2023Preview)
 - [Sector Z Arcadian 2023 Preview (Feb 3rd, 2023)](/SectorZArcadianPreview)
@@ -28,3 +32,4 @@ if you need to get a hold of me for anything, e-mail me at cisinthiseconomy@prot
 - [Somnio Preview (March 3rd, 2023)](/SomnioPreview)
 - [My thoughts on the first 2 months of EU Melee in 2024 (Feb 29th, 2024)](/MeleeFeb2024Thoughts)
 - [Dutch Melee PR 2025 Blurbs (Feb 1st, 2026)](/DutchMeleePR2025)
+- [DMC 2026 Retrospective (Dec 19th, 2026)](/DMC2026Retrospective)
