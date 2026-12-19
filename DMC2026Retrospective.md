@@ -8,7 +8,7 @@ Competing in the wildcard/rest of the world category every year is actually such
 ### Why do I put myself through this every year?
 
 I can't lie, I sometimes wish that one of the biggest turntablism events of the year wasn't a competition. 
-I absolutely love coming up with battle sets every year and always enjoy the entire process from composition all the way to performing it at the very end, until the moment comes where I remember that despite DMC being there as a celebration of the artform, I get to go through the humiliation ritual of getting openly judged by my peers (or sometimes some old heads I've never heard of) on if my musicianship actually has any merit at all to them.
+I absolutely love coming up with battle sets every year and always enjoy the entire process from composition all the way to performing it at the very end, until the moment comes when I remember that despite DMC being there as a celebration of the artform, I get to go through the humiliation ritual of getting openly judged by my peers (or sometimes some old heads I've never heard of) on if my musicianship actually has any merit at all to them.
 At least when the battle is in-person you get to actually talk to people about your set and you get to actually understand that there's actually a lot of appreciation for the sets that don't make the podium from both the crowd and the judges that the cruelness of battle judging doesn't communicate in any way at all.
 
 In June of this year I traveled up to Manchester, England for a DJ gig at a local pub (shoutouts to the Homebrew crew, Derby Brewers Arms and yyre in particular for inviting me out!) and I got to stay at the house of Tommy P-Nuts for a day or two before I travelled back home. 
