@@ -2,7 +2,7 @@
 *written by [ur good buddy nago](http://cisinthiseconomy.com)*
 
 ### Another year and as such, another DMC season has gone by. 
-This is perhaps the first year in a while where I have ended the battle season on a positive note as opposed to previous year, of course primarily because I actually managed to qualify for the world finals. 
+This is perhaps the first year in a while where I have ended the battle season on a positive note as opposed to previous years, of course primarily because I actually managed to qualify for the world finals. 
 Competing in the wildcard/rest of the world category every year is actually such a miserable experience and managing to escape the endless cycle of submitting your one set in the middle of the year only to get sent an e-mail a month or so later telling you you weren't good enough has been a very nice respite from the crushing disappointment that I otherwise tend to feel around the end of the summer every year.
 
 ### Why do I put myself through this every year?
